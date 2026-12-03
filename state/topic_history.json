@@ -563,5 +563,42 @@
     ],
     "facts_hash": "beb02f2bd4c579c736eb33d7d26e92291479f9dadfe58c616b6df45dd3b515cc",
     "created_at": "2026-12-02T04:57:02.691529+00:00"
+  },
+  {
+    "job_id": "20261203_091928_749339",
+    "topic_id": "ipl_most_centuries",
+    "title": "ALL-TIME INTERNATIONAL CRICKET WICKETS (1985 - 2024)",
+    "lane": "sports",
+    "angle_id": "custom",
+    "entities": [
+      "Muttiah Muralitharan",
+      "Shane Warne",
+      "James Anderson",
+      "Anil Kumble",
+      "Glenn McGrath",
+      "Wasim Akram",
+      "Stuart Broad",
+      "Courtney Walsh",
+      "Ravichandran Ashwin",
+      "Brett Lee"
+    ],
+    "facts_hash": "98d068dcc4b90de9f3e9b914f133be36388c41702a32568315c173f8feda6e84",
+    "created_at": "2026-12-03T09:19:28.330163+00:00"
+  },
+  {
+    "job_id": "20261203_092216_5e5489",
+    "topic_id": "ipl_most_centuries",
+    "title": "IPL ALL-TIME MOST SIXES",
+    "lane": "sports",
+    "angle_id": "custom",
+    "entities": [
+      "Chris Gayle",
+      "Rohit Sharma",
+      "Virat Kohli",
+      "MS Dhoni",
+      "AB de Villiers"
+    ],
+    "facts_hash": "1ed777eacf72a709b791bd601361ace05d7e565b9050f506da15a796f7c00c35",
+    "created_at": "2026-12-03T09:22:16.757497+00:00"
   }
 ]
